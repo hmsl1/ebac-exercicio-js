@@ -1,3 +1,5 @@
+// Calcule o MDC (máximo divisor comum) entre dois números.
+
 function calcularMDC(a, b) {
   while (b !== 0) {
     let resto = a % b;
