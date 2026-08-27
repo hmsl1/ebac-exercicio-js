@@ -16,6 +16,8 @@ function encontrarIndices(numeros) {
   return { indiceMaior, indiceMenor };
 }
 
+module.exports = { encontrarIndices };
+
 // Exemplos:
 const lista = [45, 12, 89, 3, 27];
 const lista2 = [2, 25, 95, 10, 34, 7, 18, 56, 1, 99];

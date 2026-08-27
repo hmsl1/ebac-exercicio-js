@@ -9,6 +9,8 @@ function calcularMDC(a, b) {
   return a;
 }
 
+module.exports = { calcularMDC };
+
 // Exemplos:
 console.log(calcularMDC(18, 12)); // Resultado: 6
 console.log(calcularMDC(20, 10)); // Resultado: 10
